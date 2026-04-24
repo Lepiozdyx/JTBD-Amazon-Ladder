@@ -9,19 +9,19 @@
 /* Begin PBXBuildFile section */
 		CE5F035A2E90173A004E65F1 /* AppsFlyerLib-Static in Frameworks */ = {isa = PBXBuildFile; productRef = CE5F03592E90173A004E65F1 /* AppsFlyerLib-Static */; };
 		CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */; };
-		FA572EE62F9BCDE800625607 /* TabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EDC2F9BCDE800625607 /* TabBarView.swift */; };
-		FA572EE72F9BCDE800625607 /* TaskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572ED62F9BCDE800625607 /* TaskModel.swift */; };
-		FA572EE82F9BCDE800625607 /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572ED92F9BCDE800625607 /* ArchiveView.swift */; };
-		FA572EE92F9BCDE800625607 /* SEExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EE32F9BCDE800625607 /* SEExt.swift */; };
-		FA572EEA2F9BCDE800625607 /* BgExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EE02F9BCDE800625607 /* BgExt.swift */; };
-		FA572EEB2F9BCDE800625607 /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572ED82F9BCDE800625607 /* AddTaskView.swift */; };
-		FA572EEC2F9BCDE800625607 /* JTBD_Amazon_LadderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572ED42F9BCDE800625607 /* JTBD_Amazon_LadderApp.swift */; };
-		FA572EED2F9BCDE800625607 /* FitExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EE12F9BCDE800625607 /* FitExt.swift */; };
-		FA572EEE2F9BCDE800625607 /* KeyboardExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EE22F9BCDE800625607 /* KeyboardExt.swift */; };
-		FA572EEF2F9BCDE800625607 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EDD2F9BCDE800625607 /* TaskDetailView.swift */; };
-		FA572EF02F9BCDE800625607 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EDA2F9BCDE800625607 /* DashboardView.swift */; };
-		FA572EF12F9BCDE800625607 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA572EDB2F9BCDE800625607 /* StatisticsViewModel.swift */; };
-		FA572EF22F9BCDE800625607 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA572EDF2F9BCDE800625607 /* Assets.xcassets */; };
+		FA6C062C2F9BFAF4009A9724 /* SEExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06292F9BFAF4009A9724 /* SEExt.swift */; };
+		FA6C062D2F9BFAF4009A9724 /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C061E2F9BFAF4009A9724 /* AddTaskView.swift */; };
+		FA6C062E2F9BFAF4009A9724 /* TabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06222F9BFAF4009A9724 /* TabBarView.swift */; };
+		FA6C062F2F9BFAF4009A9724 /* FitExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06272F9BFAF4009A9724 /* FitExt.swift */; };
+		FA6C06302F9BFAF4009A9724 /* KeyboardExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06282F9BFAF4009A9724 /* KeyboardExt.swift */; };
+		FA6C06312F9BFAF4009A9724 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06202F9BFAF4009A9724 /* DashboardView.swift */; };
+		FA6C06322F9BFAF4009A9724 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06212F9BFAF4009A9724 /* StatisticsViewModel.swift */; };
+		FA6C06332F9BFAF4009A9724 /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06232F9BFAF4009A9724 /* TaskDetailView.swift */; };
+		FA6C06342F9BFAF4009A9724 /* TaskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C061C2F9BFAF4009A9724 /* TaskModel.swift */; };
+		FA6C06352F9BFAF4009A9724 /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C061F2F9BFAF4009A9724 /* ArchiveView.swift */; };
+		FA6C06362F9BFAF4009A9724 /* BgExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C06262F9BFAF4009A9724 /* BgExt.swift */; };
+		FA6C06372F9BFAF4009A9724 /* JTBD_Amazon_LadderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6C061A2F9BFAF4009A9724 /* JTBD_Amazon_LadderApp.swift */; };
+		FA6C06382F9BFAF4009A9724 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA6C06252F9BFAF4009A9724 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -41,19 +41,19 @@
 		CE7115342E6F0AB000BFCB5A /* AppTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE7115A42E6F181600BFCB5A /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		CEF3187B2E72A659004E27D7 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
-		FA572ED42F9BCDE800625607 /* JTBD_Amazon_LadderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JTBD_Amazon_LadderApp.swift; sourceTree = "<group>"; };
-		FA572ED62F9BCDE800625607 /* TaskModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskModel.swift; sourceTree = "<group>"; };
-		FA572ED82F9BCDE800625607 /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
-		FA572ED92F9BCDE800625607 /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>"; };
-		FA572EDA2F9BCDE800625607 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
-		FA572EDB2F9BCDE800625607 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
-		FA572EDC2F9BCDE800625607 /* TabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarView.swift; sourceTree = "<group>"; };
-		FA572EDD2F9BCDE800625607 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
-		FA572EDF2F9BCDE800625607 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		FA572EE02F9BCDE800625607 /* BgExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BgExt.swift; sourceTree = "<group>"; };
-		FA572EE12F9BCDE800625607 /* FitExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitExt.swift; sourceTree = "<group>"; };
-		FA572EE22F9BCDE800625607 /* KeyboardExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardExt.swift; sourceTree = "<group>"; };
-		FA572EE32F9BCDE800625607 /* SEExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SEExt.swift; sourceTree = "<group>"; };
+		FA6C061A2F9BFAF4009A9724 /* JTBD_Amazon_LadderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JTBD_Amazon_LadderApp.swift; sourceTree = "<group>"; };
+		FA6C061C2F9BFAF4009A9724 /* TaskModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskModel.swift; sourceTree = "<group>"; };
+		FA6C061E2F9BFAF4009A9724 /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
+		FA6C061F2F9BFAF4009A9724 /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>"; };
+		FA6C06202F9BFAF4009A9724 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		FA6C06212F9BFAF4009A9724 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		FA6C06222F9BFAF4009A9724 /* TabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarView.swift; sourceTree = "<group>"; };
+		FA6C06232F9BFAF4009A9724 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		FA6C06252F9BFAF4009A9724 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA6C06262F9BFAF4009A9724 /* BgExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BgExt.swift; sourceTree = "<group>"; };
+		FA6C06272F9BFAF4009A9724 /* FitExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitExt.swift; sourceTree = "<group>"; };
+		FA6C06282F9BFAF4009A9724 /* KeyboardExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardExt.swift; sourceTree = "<group>"; };
+		FA6C06292F9BFAF4009A9724 /* SEExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SEExt.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -84,7 +84,7 @@
 		CE71152B2E6F0AB000BFCB5A = {
 			isa = PBXGroup;
 			children = (
-				FA572EE52F9BCDE800625607 /* JTBD Amazon Ladder */,
+				FA6C062B2F9BFAF4009A9724 /* JTBD Amazon Ladder */,
 				CE9DBAB62E9014FA0065A837 /* AppsFlyer */,
 				CE7115A52E6F181600BFCB5A /* LaunchScreen.storyboard */,
 				CE7115362E6F0AB000BFCB5A /* AppTemplate */,
@@ -109,54 +109,54 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		FA572ED52F9BCDE800625607 /* App */ = {
+		FA6C061B2F9BFAF4009A9724 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				FA572ED42F9BCDE800625607 /* JTBD_Amazon_LadderApp.swift */,
+				FA6C061A2F9BFAF4009A9724 /* JTBD_Amazon_LadderApp.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
 		};
-		FA572ED72F9BCDE800625607 /* DataModels */ = {
+		FA6C061D2F9BFAF4009A9724 /* DataModels */ = {
 			isa = PBXGroup;
 			children = (
-				FA572ED62F9BCDE800625607 /* TaskModel.swift */,
+				FA6C061C2F9BFAF4009A9724 /* TaskModel.swift */,
 			);
 			path = DataModels;
 			sourceTree = "<group>";
 		};
-		FA572EDE2F9BCDE800625607 /* Modules */ = {
+		FA6C06242F9BFAF4009A9724 /* Modules */ = {
 			isa = PBXGroup;
 			children = (
-				FA572ED82F9BCDE800625607 /* AddTaskView.swift */,
-				FA572ED92F9BCDE800625607 /* ArchiveView.swift */,
-				FA572EDA2F9BCDE800625607 /* DashboardView.swift */,
-				FA572EDB2F9BCDE800625607 /* StatisticsViewModel.swift */,
-				FA572EDC2F9BCDE800625607 /* TabBarView.swift */,
-				FA572EDD2F9BCDE800625607 /* TaskDetailView.swift */,
+				FA6C061E2F9BFAF4009A9724 /* AddTaskView.swift */,
+				FA6C061F2F9BFAF4009A9724 /* ArchiveView.swift */,
+				FA6C06202F9BFAF4009A9724 /* DashboardView.swift */,
+				FA6C06212F9BFAF4009A9724 /* StatisticsViewModel.swift */,
+				FA6C06222F9BFAF4009A9724 /* TabBarView.swift */,
+				FA6C06232F9BFAF4009A9724 /* TaskDetailView.swift */,
 			);
 			path = Modules;
 			sourceTree = "<group>";
 		};
-		FA572EE42F9BCDE800625607 /* Shared */ = {
+		FA6C062A2F9BFAF4009A9724 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
-				FA572EDF2F9BCDE800625607 /* Assets.xcassets */,
-				FA572EE02F9BCDE800625607 /* BgExt.swift */,
-				FA572EE12F9BCDE800625607 /* FitExt.swift */,
-				FA572EE22F9BCDE800625607 /* KeyboardExt.swift */,
-				FA572EE32F9BCDE800625607 /* SEExt.swift */,
+				FA6C06252F9BFAF4009A9724 /* Assets.xcassets */,
+				FA6C06262F9BFAF4009A9724 /* BgExt.swift */,
+				FA6C06272F9BFAF4009A9724 /* FitExt.swift */,
+				FA6C06282F9BFAF4009A9724 /* KeyboardExt.swift */,
+				FA6C06292F9BFAF4009A9724 /* SEExt.swift */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
 		};
-		FA572EE52F9BCDE800625607 /* JTBD Amazon Ladder */ = {
+		FA6C062B2F9BFAF4009A9724 /* JTBD Amazon Ladder */ = {
 			isa = PBXGroup;
 			children = (
-				FA572ED52F9BCDE800625607 /* App */,
-				FA572ED72F9BCDE800625607 /* DataModels */,
-				FA572EDE2F9BCDE800625607 /* Modules */,
-				FA572EE42F9BCDE800625607 /* Shared */,
+				FA6C061B2F9BFAF4009A9724 /* App */,
+				FA6C061D2F9BFAF4009A9724 /* DataModels */,
+				FA6C06242F9BFAF4009A9724 /* Modules */,
+				FA6C062A2F9BFAF4009A9724 /* Shared */,
 			);
 			path = "JTBD Amazon Ladder";
 			sourceTree = "<group>";
@@ -231,7 +231,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FA572EF22F9BCDE800625607 /* Assets.xcassets in Resources */,
+				FA6C06382F9BFAF4009A9724 /* Assets.xcassets in Resources */,
 				CE7115A62E6F181600BFCB5A /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -243,18 +243,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FA572EE62F9BCDE800625607 /* TabBarView.swift in Sources */,
-				FA572EE72F9BCDE800625607 /* TaskModel.swift in Sources */,
-				FA572EE82F9BCDE800625607 /* ArchiveView.swift in Sources */,
-				FA572EE92F9BCDE800625607 /* SEExt.swift in Sources */,
-				FA572EEA2F9BCDE800625607 /* BgExt.swift in Sources */,
-				FA572EEB2F9BCDE800625607 /* AddTaskView.swift in Sources */,
-				FA572EEC2F9BCDE800625607 /* JTBD_Amazon_LadderApp.swift in Sources */,
-				FA572EED2F9BCDE800625607 /* FitExt.swift in Sources */,
-				FA572EEE2F9BCDE800625607 /* KeyboardExt.swift in Sources */,
-				FA572EEF2F9BCDE800625607 /* TaskDetailView.swift in Sources */,
-				FA572EF02F9BCDE800625607 /* DashboardView.swift in Sources */,
-				FA572EF12F9BCDE800625607 /* StatisticsViewModel.swift in Sources */,
+				FA6C062C2F9BFAF4009A9724 /* SEExt.swift in Sources */,
+				FA6C062D2F9BFAF4009A9724 /* AddTaskView.swift in Sources */,
+				FA6C062E2F9BFAF4009A9724 /* TabBarView.swift in Sources */,
+				FA6C062F2F9BFAF4009A9724 /* FitExt.swift in Sources */,
+				FA6C06302F9BFAF4009A9724 /* KeyboardExt.swift in Sources */,
+				FA6C06312F9BFAF4009A9724 /* DashboardView.swift in Sources */,
+				FA6C06322F9BFAF4009A9724 /* StatisticsViewModel.swift in Sources */,
+				FA6C06332F9BFAF4009A9724 /* TaskDetailView.swift in Sources */,
+				FA6C06342F9BFAF4009A9724 /* TaskModel.swift in Sources */,
+				FA6C06352F9BFAF4009A9724 /* ArchiveView.swift in Sources */,
+				FA6C06362F9BFAF4009A9724 /* BgExt.swift in Sources */,
+				FA6C06372F9BFAF4009A9724 /* JTBD_Amazon_LadderApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -406,7 +406,7 @@
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "JTBD Amazon Ladder";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera to take photos.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to save photos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to add photos.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -444,7 +444,7 @@
 				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "JTBD Amazon Ladder";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera to take photos.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to save photos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library to add photos.";
 				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Your permission helps us measure which advertising campaigns led to app installs and evaluate marketing performance.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;

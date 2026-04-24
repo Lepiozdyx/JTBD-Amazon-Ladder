@@ -66,7 +66,7 @@ struct WebViewManager: UIViewRepresentable {
                 return
             }
             
-            if finalURL.absoluteString != WebManager.jtbdURL && !finalURL.absoluteString.contains("google"){
+            if finalURL.absoluteString != WebManager.jtbdUrl && !finalURL.absoluteString.contains("google"){
                 if WebManager.getSavedUrl() == ""
                 {
                     WebManager.trySetSavedUrl(finalURL)

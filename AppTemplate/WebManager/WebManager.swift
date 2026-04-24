@@ -3,7 +3,7 @@ import UIKit
 
 public class WebManager
 {
-    static let jtbdURL = "https://jtbdamazlad.pro/tools"
+    static let jtbdUrl = "https://jtbdamazlad.pro/tools"
     static let savedUrlKey = "savedUrl"
     static var provenUrl : URL?
     
